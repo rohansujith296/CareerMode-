@@ -1,0 +1,143 @@
+{
+    "advanced": [
+        {
+            "id": "adv-001",
+            "difficulty": "advanced",
+            "topic": "bmd",
+            "question": "Derive the equation for maximum bending moment in a simply supported beam with UDL using integration.",
+            "expectedKeywords": [
+                "integration",
+                "derivative",
+                "moment",
+                "equation",
+                "dM/dx",
+                "shear",
+                "force",
+                "boundary",
+                "conditions",
+                "wL",
+                "squared"
+            ],
+            "hints": [
+                "Start with the relationship dM/dx = V",
+                "Express shear force as a function of x",
+                "Apply boundary conditions"
+            ],
+            "followUpQuestions": [
+                "What are the boundary conditions for this problem?",
+                "How would you verify your answer?"
+            ]
+        },
+        {
+            "id": "adv-002",
+            "difficulty": "advanced",
+            "topic": "sfd",
+            "question": "For a beam with combined loading (point loads and UDL), explain your step-by-step approach to drawing the SFD.",
+            "expectedKeywords": [
+                "reactions",
+                "first",
+                "calculate",
+                "section",
+                "cut",
+                "left",
+                "right",
+                "sum",
+                "forces",
+                "plot",
+                "discontinuities",
+                "slopes"
+            ],
+            "hints": [
+                "Always start by finding support reactions",
+                "Work section by section from left to right",
+                "Consider load types and their effects"
+            ],
+            "followUpQuestions": [
+                "How do you decide where to make section cuts?",
+                "What checks can you perform to verify your diagram?"
+            ]
+        },
+        {
+            "id": "adv-003",
+            "difficulty": "advanced",
+            "topic": "general",
+            "question": "Compare and contrast the structural behavior of a cantilever beam versus a simply supported beam under similar loading.",
+            "expectedKeywords": [
+                "deflection",
+                "moment",
+                "distribution",
+                "fixed",
+                "support",
+                "maximum",
+                "stiffness",
+                "reactions",
+                "different",
+                "behavior"
+            ],
+            "hints": [
+                "Consider how supports constrain the beams differently",
+                "Think about moment distribution and maximum values",
+                "Deflection patterns are very different"
+            ],
+            "followUpQuestions": [
+                "Which configuration is more efficient for carrying loads?",
+                "How does this affect real-world design decisions?"
+            ]
+        },
+        {
+            "id": "adv-004",
+            "difficulty": "advanced",
+            "topic": "bmd",
+            "question": "Explain the concept of contraflexure points and their significance in beam design.",
+            "expectedKeywords": [
+                "zero",
+                "bending",
+                "moment",
+                "point",
+                "changes",
+                "sign",
+                "inflection",
+                "sagging",
+                "hogging",
+                "transition",
+                "design"
+            ],
+            "hints": [
+                "Points where bending moment changes from positive to negative",
+                "Important for understanding stress distribution",
+                "Affects placement of reinforcement in concrete beams"
+            ],
+            "followUpQuestions": [
+                "How do you locate contraflexure points mathematically?",
+                "Why are they important in reinforced concrete design?"
+            ]
+        },
+        {
+            "id": "adv-005",
+            "difficulty": "advanced",
+            "topic": "general",
+            "question": "How would you apply superposition principle to analyze a beam with multiple load cases?",
+            "expectedKeywords": [
+                "superposition",
+                "linear",
+                "elastic",
+                "individual",
+                "loads",
+                "separate",
+                "combine",
+                "results",
+                "principle",
+                "add"
+            ],
+            "hints": [
+                "Analyze each load case independently",
+                "Combine results algebraically",
+                "Valid only for linearly elastic materials"
+            ],
+            "followUpQuestions": [
+                "What are the limitations of superposition?",
+                "Give an example where you'd use this in practice."
+            ]
+        }
+    ]
+}

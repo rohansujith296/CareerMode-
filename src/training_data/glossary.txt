@@ -1,0 +1,9 @@
+
+STRUCTURAL ANALYSIS GLOSSARY (SAMPLE)
+
+Shear Force Diagram (SFD): A graph showing the variation of shear force along the length of a beam.
+Bending Moment Diagram (BMD): A graph showing the variation of bending moment along the length of a beam.
+Point of Contraflexure: The point where the Bending Moment Diagram changes sign (crosses zero). At this point, the beam curvature changes from concave to convex or vice versa.
+Hogging: Negative bending moment, causing the beam to curve upwards (like a frown). Top fibers in tension, bottom in compression.
+Sagging: Positive bending moment, causing the beam to curve downwards (like a smile). Bottom fibers in tension, top in compression.
+Singularity Functions: Mathematical functions (Macaulay's method) used to describe discontinuous loading conditions in beam analysis.

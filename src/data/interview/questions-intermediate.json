@@ -1,0 +1,133 @@
+{
+    "intermediate": [
+        {
+            "id": "inter-001",
+            "difficulty": "intermediate",
+            "topic": "sfd",
+            "question": "For a simply supported beam with a uniformly distributed load, how does the shear force vary along the beam?",
+            "expectedKeywords": [
+                "linear",
+                "decreasing",
+                "maximum",
+                "supports",
+                "zero",
+                "center",
+                "slope",
+                "constant",
+                "straight",
+                "line"
+            ],
+            "hints": [
+                "Consider how UDL affects shear at each point",
+                "The rate of change is constant for uniform loads"
+            ],
+            "followUpQuestions": [
+                "At what point is the shear force zero for this configuration?",
+                "How would the diagram change if the load wasn't uniform?"
+            ]
+        },
+        {
+            "id": "inter-002",
+            "difficulty": "intermediate",
+            "topic": "bmd",
+            "question": "Where does maximum bending moment occur in a simply supported beam with UDL, and what is its value?",
+            "expectedKeywords": [
+                "center",
+                "midspan",
+                "maximum",
+                "wL squared",
+                "eight",
+                "formula",
+                "parabolic",
+                "curve"
+            ],
+            "hints": [
+                "Maximum moment occurs where shear force is zero",
+                "The formula involves w, L, and a constant"
+            ],
+            "followUpQuestions": [
+                "How did you derive this formula?",
+                "What would change if it was a point load instead?"
+            ]
+        },
+        {
+            "id": "inter-003",
+            "difficulty": "intermediate",
+            "topic": "reactions",
+            "question": "How do you handle a cantilever beam with multiple loads when calculating reactions?",
+            "expectedKeywords": [
+                "fixed",
+                "support",
+                "moment",
+                "reaction",
+                "vertical",
+                "horizontal",
+                "equilibrium",
+                "sum",
+                "individual",
+                "loads"
+            ],
+            "hints": [
+                "A fixed support can resist both forces and moments",
+                "Apply equilibrium equations considering all loads"
+            ],
+            "followUpQuestions": [
+                "What makes a cantilever different from simply supported?",
+                "How do you calculate the fixing moment?"
+            ]
+        },
+        {
+            "id": "inter-004",
+            "difficulty": "intermediate",
+            "topic": "sfd",
+            "question": "Explain the jump discontinuity in a Shear Force Diagram. When does it occur?",
+            "expectedKeywords": [
+                "point",
+                "load",
+                "sudden",
+                "change",
+                "jump",
+                "discontinuity",
+                "magnitude",
+                "equal",
+                "load",
+                "vertical"
+            ],
+            "hints": [
+                "Think about what happens at a concentrated load",
+                "The jump magnitude equals the point load value"
+            ],
+            "followUpQuestions": [
+                "Does a UDL create discontinuities in the SFD?",
+                "What about in the BMD - are there discontinuities there?"
+            ]
+        },
+        {
+            "id": "inter-005",
+            "difficulty": "intermediate",
+            "topic": "bmd",
+            "question": "How do you construct a BMD from a given SFD?",
+            "expectedKeywords": [
+                "area",
+                "under",
+                "curve",
+                "SFD",
+                "integral",
+                "accumulate",
+                "starting",
+                "zero",
+                "calculate",
+                "each",
+                "section"
+            ],
+            "hints": [
+                "The area under SFD gives change in BM",
+                "Start from one end and accumulate areas"
+            ],
+            "followUpQuestions": [
+                "Why does this method work mathematically?",
+                "What if you have negative areas in the SFD?"
+            ]
+        }
+    ]
+}

@@ -1,0 +1,139 @@
+{
+    "basic": [
+        {
+            "id": "basic-001",
+            "difficulty": "basic",
+            "topic": "general",
+            "question": "Can you explain what a simply supported beam is?",
+            "expectedKeywords": [
+                "beam",
+                "support",
+                "two",
+                "pin",
+                "roller",
+                "ends",
+                "fixed",
+                "moment",
+                "reaction",
+                "vertical",
+                "horizontal"
+            ],
+            "hints": [
+                "Think about the types of supports at each end",
+                "Consider what forces and moments the supports can resist"
+            ],
+            "followUpQuestions": [
+                "What are the differences between a pin support and a roller support?",
+                "Can a simply supported beam resist moment at the supports?"
+            ],
+            "relatedConcepts": [
+                "support-reactions",
+                "beam-types",
+                "static-equilibrium"
+            ]
+        },
+        {
+            "id": "basic-002",
+            "difficulty": "basic",
+            "topic": "reactions",
+            "question": "How do you calculate reaction forces for a simply supported beam?",
+            "expectedKeywords": [
+                "equilibrium",
+                "sum",
+                "forces",
+                "moments",
+                "zero",
+                "vertical",
+                "horizontal",
+                "taking",
+                "moment",
+                "point"
+            ],
+            "hints": [
+                "Remember the equilibrium equations",
+                "Sum of vertical forces equals zero, sum of moments equals zero"
+            ],
+            "followUpQuestions": [
+                "Why do we take moments about a point to find reactions?",
+                "What happens if the beam is not in equilibrium?"
+            ]
+        },
+        {
+            "id": "basic-003",
+            "difficulty": "basic",
+            "topic": "sfd",
+            "question": "What is a Shear Force Diagram and what does it represent?",
+            "expectedKeywords": [
+                "diagram",
+                "shear",
+                "force",
+                "variation",
+                "along",
+                "length",
+                "beam",
+                "plot",
+                "graph",
+                "shows",
+                "internal"
+            ],
+            "hints": [
+                "Think about what internal forces exist in a beam",
+                "Consider how forces vary along the beam's length"
+            ],
+            "followUpQuestions": [
+                "How do you calculate shear force at any point along the beam?",
+                "What happens to the SFD when you encounter a point load?"
+            ]
+        },
+        {
+            "id": "basic-004",
+            "difficulty": "basic",
+            "topic": "bmd",
+            "question": "What is the relationship between Shear Force and Bending Moment?",
+            "expectedKeywords": [
+                "slope",
+                "SFD",
+                "BMD",
+                "derivative",
+                "integral",
+                "rate",
+                "change",
+                "relationship",
+                "mathematical"
+            ],
+            "hints": [
+                "Think about calculus - derivatives and integrals",
+                "The slope of BMD equals the value of SF"
+            ],
+            "followUpQuestions": [
+                "If shear force is zero at a point, what does that tell you about the bending moment?",
+                "How can you use this relationship to check your diagrams?"
+            ]
+        },
+        {
+            "id": "basic-005",
+            "difficulty": "basic",
+            "topic": "sfd",
+            "question": "What are the sign conventions for Shear Force?",
+            "expectedKeywords": [
+                "positive",
+                "negative",
+                "upward",
+                "downward",
+                "left",
+                "right",
+                "face",
+                "clockwise",
+                "counterclockwise"
+            ],
+            "hints": [
+                "Consider forces on the left face of a cut section",
+                "Upward forces on the left face are typically positive"
+            ],
+            "followUpQuestions": [
+                "Why is it important to be consistent with sign conventions?",
+                "How does the sign convention affect the shape of your SFD?"
+            ]
+        }
+    ]
+}

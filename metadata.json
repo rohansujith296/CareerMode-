@@ -1,0 +1,7 @@
+{
+  "name": "Reaction Forces Simulator",
+  "description": "An interactive physics simulation for exploring static equilibrium and reaction forces on beams, featuring real-time calculations and neon-glow aesthetics.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
